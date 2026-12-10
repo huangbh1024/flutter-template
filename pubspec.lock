@@ -172,26 +172,26 @@ packages:
     dependency: "direct main"
     description:
       name: ispect
-      sha256: fe5d798a43c33666431613f3a36a0b5290af440cd3eacd53dc3561c4bca3e21b
+      sha256: c336b7f58214a87e23134b56a758522c98737a26367421c02f1cc8f5fbf057a3
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.0-dev.1"
+    version: "8.0.0-dev.6"
   ispect_layout:
     dependency: transitive
     description:
       name: ispect_layout
-      sha256: "7559373a672f0765a64de525b591528a9ce2342bf3e466f9cd47c844d183f014"
+      sha256: "81a694b1dca83e2c0629e499e0d17ad6ccd2843bdeb179b5db15ca0ea34c072d"
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.0-dev.1"
+    version: "8.0.0-dev.6"
   ispectify:
     dependency: transitive
     description:
       name: ispectify
-      sha256: "752d6e5331f376058ddc8f2534b51cbfcbcd36d295bb184773e96bdf42210ae4"
+      sha256: "86bcdcaabd2e238b2bfcba8ec493577c203d0cb185c5034f98135484155e47a5"
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.0-dev.1"
+    version: "8.0.0-dev.6"
   jni:
     dependency: transitive
     description:
