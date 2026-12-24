@@ -14,7 +14,7 @@ dependencies:
   flutter:
     sdk: flutter
   # Material 组件库（Flutter 3.47+ 独立发布的 material_ui）。
-  material_ui: ^1.1.0
+  material_ui: ^1.14.0
   # 状态管理：所有页面状态、依赖注入统一走 Riverpod。
   flutter_riverpod: ^3.5.0
   # 日期 / 数字格式化。
@@ -23,7 +23,7 @@ dependencies:
   cupertino_icons: ^2.0.0
   # 屏内调试面板（日志 / 网络 / Widget 树 / 存储），仅 debug、profile 构建可用。
   # 8.0 起面板改用 material_ui；仍是预发布版，精确锁版本，升级需单独验证。
-  ispect: 8.0.0-dev.1
+  ispect: 8.0.0-dev.7
 
 dev_dependencies:
   flutter_test:
