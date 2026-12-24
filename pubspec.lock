@@ -172,26 +172,26 @@ packages:
     dependency: "direct main"
     description:
       name: ispect
-      sha256: fe5d798a43c33666431613f3a36a0b5290af440cd3eacd53dc3561c4bca3e21b
+      sha256: "98e5d16294e87ce88eccc9e30789dd4a5aa833a71a9f9d9fcfecabb951913560"
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.0-dev.1"
+    version: "8.0.0-dev.7"
   ispect_layout:
     dependency: transitive
     description:
       name: ispect_layout
-      sha256: "7559373a672f0765a64de525b591528a9ce2342bf3e466f9cd47c844d183f014"
+      sha256: "8e4681e8d297e3a22dc8a46e5016e00a96975eed05186e1168426b95cc382499"
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.0-dev.1"
+    version: "8.0.0-dev.7"
   ispectify:
     dependency: transitive
     description:
       name: ispectify
-      sha256: "752d6e5331f376058ddc8f2534b51cbfcbcd36d295bb184773e96bdf42210ae4"
+      sha256: "7dc4b490c57779a219d94aed93ce09c148f3ed8a1d3f0f2a2dd849803b309320"
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.0-dev.1"
+    version: "8.0.0-dev.7"
   jni:
     dependency: transitive
     description:
@@ -284,10 +284,10 @@ packages:
     dependency: "direct main"
     description:
       name: material_ui
-      sha256: a6b19012df437a356cbc01f8ea22a105e07194c47c9a6009da0032a0ce35c4ab
+      sha256: "78e38fa3f51c5210da9f4880a5ced6104286d03bec9852bc36339f204e80c626"
       url: "https://pub.dev"
     source: hosted
-    version: "1.11.1"
+    version: "1.14.0"
   meta:
     dependency: transitive
     description:
